@@ -1,3 +1,12 @@
+<!--
+  ファイル名 / File: TESTING.md
+  概要 / Description: 神奈中バス接近情報のテストの決まり / Testing rules for the Kanachu bus approach information page
+  作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
+  作成日 / Created: 2026-12-08
+  版 / Version: 1.0.0
+  ライセンス / License: MIT
+  SPDX-License-Identifier: MIT
+-->
 # TESTING — kanachuBus
 
 この製品のテストの決まり。共通ルール・Identity・品質確認規定の決まりは書き写さず、参照する。

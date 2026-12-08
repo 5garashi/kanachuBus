@@ -1,10 +1,19 @@
+<!--
+  ファイル名 / File: index.html
+  概要 / Description: 神奈中バス接近情報（光が丘大通り発着）/ Kanachu bus approach information page
+  作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
+  作成日 / Created: 2026-12-08
+  版 / Version: 1.0.0
+  ライセンス / License: MIT
+  SPDX-License-Identifier: MIT
+-->
 <!doctype html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,3 95,38 78,93 22,93 5,38' fill='%23FFE699' stroke='%23385723' stroke-width='7'/%3E%3Ctext x='50' y='54' text-anchor='middle' dominant-baseline='central' font-family='sans-serif' font-size='44' font-weight='700' fill='%23385723'%3E%E3%83%90%3C/text%3E%3C/svg%3E">
 <title>神奈中バス接近情報</title>
 <style>
 
@@ -38,7 +47,9 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Hiragino Kak
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--volt);outline-offset:2px}
 .site-header{background:var(--head);border-bottom:3px solid var(--ink)}
 .head-inner{max-width:760px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand-block{min-width:0}
+.brand-block{min-width:0;display:flex;align-items:center;gap:16px}
+.logotype{height:42px;width:auto;flex:none;display:block}
+.brand-text{min-width:0}
 .office{display:block;font-size:13px;font-weight:700;color:var(--steel);letter-spacing:.06em}
 .site-header h1{font-size:21px;font-weight:800;letter-spacing:.04em;line-height:1.35;margin:1px 0 0;color:var(--ink)}
 .mark{height:36px;width:auto;aspect-ratio:560/450;flex:none;display:block}
@@ -104,7 +115,7 @@ code{background:var(--head);color:var(--ink);padding:1px 6px;border-radius:6px;f
 .motto{margin:14px 0 0;font-size:13.5px;font-weight:700;color:var(--steel);letter-spacing:.03em}
 .foot-note{margin:18px 0 0;font-size:12.5px;color:var(--steel);font-weight:600}
 .foot-note a{color:var(--ink);display:inline-block;min-height:32px;padding:4px 0;font-weight:700}
-@media(max-width:480px){.site-header h1{font-size:19px}.head-inner{padding:10px 16px}.mark{height:30px}.foot-brand .mark{height:26px}}
+@media(max-width:480px){.site-header h1{font-size:19px}.head-inner{padding:10px 16px}.mark{height:30px}.foot-brand .mark{height:26px}.logotype{height:32px}.brand-block{gap:10px}}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
 
 </style>
@@ -113,8 +124,11 @@ code{background:var(--head);color:var(--ink);padding:1px 6px;border-radius:6px;f
 <header class="site-header">
   <div class="head-inner">
     <div class="brand-block">
+      <img class="logotype" src="assets/5garashi_logotype_outlined.svg" alt="5garashi.com設計事務所" onerror="this.style.display='none'">
+      <div class="brand-text">
       <span class="office">5garashi.com設計事務所</span>
       <h1>神奈中バス接近情報</h1>
+      </div>
     </div>
     <svg class="mark" viewBox="0 0 560 450" role="img" aria-label="5garashi.com設計事務所シンボルマーク"><g fill="var(--mark,#B92613)"><path transform="translate(165,235) rotate(8)" d="M0,-190 C22,-126 22,126 0,190 C-22,126 -22,-126 0,-190 Z"/><path transform="translate(245,235) rotate(8)" d="M0,-190 C22,-126 22,126 0,190 C-22,126 -22,-126 0,-190 Z"/><path transform="translate(325,235) rotate(8)" d="M0,-190 C22,-126 22,126 0,190 C-22,126 -22,-126 0,-190 Z"/><path transform="translate(405,235) rotate(8)" d="M0,-190 C22,-126 22,126 0,190 C-22,126 -22,-126 0,-190 Z"/><path transform="translate(280,180) rotate(-4)" d="M-248,0 C-160,-27 160,-27 248,0 C160,27 -160,27 -248,0 Z"/></g></svg>
   </div>
@@ -212,6 +226,7 @@ code{background:var(--head);color:var(--ink);padding:1px 6px;border-radius:6px;f
     <p class="motto">回路にも、画面にも、暮らしにも——五本の唐辛子。</p>
     <p class="foot-note">接近情報の提供：<a href="https://real.kanachu.jp/pc/top" target="_blank" rel="noopener">神奈川中央交通 バスロケーションシステム</a><br>
     運行状況は公式ページの表示が最新です。</p>
+    <p class="foot-note">版 / Version: <span data-version>1.0.0</span></p>
   </div>
 </footer>
 <script>

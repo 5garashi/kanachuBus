@@ -1,2 +1,8 @@
+# ファイル名 / File: _config.yml
+# 概要 / Description: GitHub Pages（Jekyll）の除外設定 / GitHub Pages (Jekyll) exclusion settings
+# 作成者 / Author: 5garashi.com設計事務所 / 5garashi.com Design Office
+# 作成日 / Created: 2026-12-08
+# ライセンス / License: MIT
+# SPDX-License-Identifier: MIT
 exclude:
   - local
